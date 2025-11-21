@@ -1,0 +1,21 @@
+gemini:
+  api_key: ${GEMINI_API_KEY}
+  model: gemini-1.5-flash
+
+qdrant:
+  host: ${QDRANT_HOST:localhost}
+  port: ${QDRANT_PORT:6333}
+  collection_name: documents
+  vector_size: 768
+
+fastapi:
+  host: 0.0.0.0
+  port: 8000
+  workers: 1
+  title: "RAG Chatbot API"
+  description: "Simple RAG-based chatbot using Qdrant and Gemini"
+
+embedding:
+  model: models/embedding-001
+  chunk_size: 500
+  chunk_overlap: 50

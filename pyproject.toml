@@ -1,0 +1,25 @@
+[build-system]
+requires = ["flit_core >=3.11,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "chat_BOT"
+version = "0.0.1"
+authors = []
+license = "MIT"
+license-files = ["LICENSE"]
+description = "Just a RAG+LLM chatbot"
+
+dependencies = [
+    "pyyaml",
+    "google-generativeai",
+    "PyMuPDF",
+    "uvicorn",
+    "fastapi",
+    "qdrant-client",
+    "python-multipart",
+]
+
+[project.scripts]
+chatbot = "chat_BOT.server:start_sasd"
+
